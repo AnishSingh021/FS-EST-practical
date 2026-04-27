@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" class="input" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" class="input" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" class="input" required>
+        <br><br>
+        <label for="mobile">Mobile No:</label>
+        <input type="tel" id="mobile" required>
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" id="male">
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">Female</label>
+        <br><br>
+        <label>Skills:</label><br>
+        <input type="checkbox" id="se">
+        <label for="se">Software Engineer</label><br>
+
+        <input type="checkbox" id="gd">
+        <label for="gd">Game Developer</label><br>
+
+        <input type="checkbox" id="cw">
+        <label for="cw">Content Writer</label>
+        <br><br>
+        <label for="address">Address:</label><br>
+        <textarea id="address" rows="3"></textarea>
+        <br><br>
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>
